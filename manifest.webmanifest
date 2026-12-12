@@ -1,5 +1,4 @@
 {
-  "id": "./",
   "name": "PDF Mono Compressor",
   "short_name": "PDF Mono",
   "description": "スキャンPDFを白黒2値化して軽量化。赤い確認印の保持にも対応。",
