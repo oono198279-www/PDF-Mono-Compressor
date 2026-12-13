@@ -42,8 +42,8 @@
 </section>
 <section class="panel stack" aria-labelledby="settingsTitle">
 <div class="row"><h2 id="settingsTitle">変換設定</h2><button class="quiet" id="reset">初期設定に戻す</button></div>
-<label for="conversion" class="row"><span class="muted">変換モード</span><select id="conversion"><option value="mono">モノクロ2値化</option><option value="red">モノクロ2値化＋赤色保持</option></select></label>
-<div class="stack" id="redSettings" hidden>
+<label for="conversion" class="row"><span class="muted">変換モード</span><select id="conversion"><option value="mono">モノクロ2値化</option><option value="red" selected>モノクロ2値化＋赤色保持</option></select></label>
+<div class="stack" id="redSettings">
 <label for="sensitivityMode" class="row"><span class="muted">赤色検出感度</span><select id="sensitivityMode"><option value="auto">自動</option><option value="manual">手動</option></select></label>
 <div class="stack" id="redManual" hidden>
 <label for="sensitivity" class="row"><span class="muted">感度を上げると薄い赤も検出</span><output id="redValue" for="sensitivity">0</output></label>
@@ -1709,7 +1709,7 @@ $('theme').onchange = event => {
 $('reset').onclick = () => {
   $('auto').checked = true;
   $('threshold').value = 180;
-  $('conversion').value = 'mono';
+  $('conversion').value = 'red';
   $('sensitivityMode').value = 'auto';
   $('sensitivity').value = 0;
   queuePreview(true);

@@ -1,6 +1,6 @@
 /* Each release installs a complete app shell before it can take control. */
 const PREFIX = 'pdf-mono-compressor:' + self.registration.scope + ':';
-const CACHE = PREFIX + 'REV_3.1';
+const CACHE = PREFIX + 'REV_3.2';
 const files = [
   'index.html',
   'manifest.webmanifest',
